@@ -94,13 +94,3 @@ q: Partial title for suggestions
 
 Response:{["Physics for Beginners", "Physics of Flight"]}
 
-7. Video Demo
-   A 3–5 minute screen recording is included, showing:
-
-Elasticsearch running (docker-compose up -d)
-Application starting (mvn spring-boot:run)
-Sample data indexing (verify with curl http://localhost:9200/courses/_count)
-/api/search endpoint with filters, pagination, and sorting
-/api/search/suggest endpoint for autocomplete
-Fuzzy search with a typo (e.g., "algreba")
-
